@@ -1,0 +1,7 @@
+{
+  "equipe": "conteudo-youtube",
+  "notificacoes": {
+    "canal": "#seguranca-demo",
+    "webhook_slack": "https://hooks.slack.com/services/T08DEMO42/B09FAKE99/abcdefghijklmnopqrstuvw"
+  }
+}

@@ -1,0 +1,12 @@
+Checklist deploy 30/11 — NÃO compartilhar
+
+1. Rodar trufflehog antes do push
+2. Revogar o bot de alertas depois do teste
+
+Token do bot Slack (staging):
+xoxb-8247591034-9123847561029-FAKEDEMO7FqHk9mNp2sL8wR
+
+PAT de CI (fictício):
+ghp_X9kL2mN7pQ4wR8tV3zA6bC1dE5fG0hJ8kM3nP7qW2x
+
+Lembrete: trocar antes da gravação final.

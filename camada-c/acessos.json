@@ -1,0 +1,5 @@
+{
+  "ambiente": "gravacao-video",
+  "ci_token_base64": "Z2hwX1g5a0wybU43cFE0d1I4dFYzekE2YkMxZEU1ZkcwaEo4a00zblA3cVcyeA==",
+  "nota": "Token GitHub em Base64 — o TruffleHog decodifica automaticamente."
+}

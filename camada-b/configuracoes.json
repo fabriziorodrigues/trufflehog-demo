@@ -1,0 +1,8 @@
+{
+  "app": "demo-interna",
+  "database": {
+    "url": "postgres://demo_admin:Xk9mP2qR7vN4wL8sT3yU6zA1bC5dE0fG@db.staging.interno:5432/trufflehog_demo",
+    "pool": 5
+  },
+  "logLevel": "info"
+}

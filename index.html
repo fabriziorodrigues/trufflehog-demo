@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>TruffleHog — Demo</title>
+  <style>
+  * { box-sizing: border-box; }
+  body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+      background: linear-gradient(165deg, #0f1419 0%, #1a2332 50%, #0d1117 100%);
+      color: #e6edf3;
+      line-height: 1.6;
+  }
+  .wrap {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 2.5rem 1.5rem 4rem;
+  }
+  h1 {
+      font-size: 1.75rem;
+      font-weight: 700;
+      margin: 0 0 0.5rem;
+      letter-spacing: -0.02em;
+  }
+  .badge {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #3fb950;
+      border: 1px solid #238636;
+      padding: 0.2rem 0.5rem;
+      border-radius: 4px;
+      margin-bottom: 1.5rem;
+  }
+  p.lead { color: #8b949e; font-size: 1.05rem; margin: 0 0 2rem; }
+  section {
+      background: rgba(22, 27, 34, 0.85);
+      border: 1px solid #30363d;
+      border-radius: 12px;
+      padding: 1.25rem 1.5rem;
+      margin-bottom: 1rem;
+  }
+  h2 { font-size: 1rem; margin: 0 0 0.75rem; color: #58a6ff; }
+  ul { margin: 0; padding-left: 1.25rem; color: #c9d1d9; }
+  code {
+      font-family: ui-monospace, 'Cascadia Code', monospace;
+      font-size: 0.85em;
+      background: #21262d;
+      padding: 0.15em 0.4em;
+      border-radius: 4px;
+  }
+  footer {
+      margin-top: 2rem;
+      font-size: 0.85rem;
+      color: #6e7681;
+  }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <span class="badge">Somente demonstração</span>
+    <h1>TruffleHog na prática</h1>
+    <p class="lead">
+      Página ilustrativa para o vídeo: secrets espalhadas nas camadas A, B e C,
+      mais arquivos na raiz. Escaneie com <code>trufflehog filesystem .</code>
+    </p>
+
+    <section>
+      <h2>O que a ferramenta faz</h2>
+      <ul>
+        <li>Classifica centenas de tipos de credenciais</li>
+        <li>Decodifica Base64 e outros formatos antes de buscar padrões</li>
+        <li>Pode varrer Git, incluindo commits antigos</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Camadas deste repo</h2>
+      <ul>
+        <li><strong>camada-a</strong> — texto com token de chat</li>
+        <li><strong>camada-b</strong> — JSON com banco e webhook</li>
+        <li><strong>camada-c</strong> — Base64 e chave privada SSH</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Comando sugerido na gravação</h2>
+      <ul>
+        <li><code>trufflehog filesystem .</code></li>
+        <li><code>trufflehog git file://.</code></li>
+      </ul>
+    </section>
+
+    <footer>
+      Nenhuma chave aqui é real. Abra o DevTools só para ver o erro clássico abaixo — o TruffleHog também lê <code>index.html</code>.
+    </footer>
+  </div>
+  <script>
+    // Anti-padrão proposital: API key fictícia embutida no front-end (stripe test)
+    const STRIPE_PUBLISHABLE = "pk_live_demoTruffleHogVideoOnlyNotRealKey01";
+    const STRIPE_SECRET = "sk_live_TruffleHogDemoFakeKey001";
+    console.debug("demo keys loaded", STRIPE_PUBLISHABLE);
+  </script>
+</body>
+</html>
